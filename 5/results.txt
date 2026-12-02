@@ -1,0 +1,89 @@
+Вариант 14 — Dresses_Attribute_Sales. Записей: 500, уникальных ID: 475, столбцов после кодирования: 147.
+Метки Recommendation: {0: 290, 1: 210}. Рейтинг 0: 120. Последние продажи доступны для 500 записей.
+
+Пропуски в признаках
+Style             0
+Price             2
+Rating            0
+Size              0
+Season            2
+NeckLine          3
+SleeveLength      2
+waiseline        87
+Material        128
+FabricType      266
+Decoration      236
+Pattern Type    109
+
+Проверенные конфигурации
+       method  k   setting  n_clusters  min_size  silhouette  eligible
+       KMeans  2 k-means++           2       181      0.0532      True
+Agglomerative  2      ward           2       146      0.0303      True
+Agglomerative  2   average           2         2      0.1010     False
+Agglomerative  2  complete           2        69      0.0255      True
+        BIRCH  2    0.6500           2       200      0.0293      True
+        BIRCH  2    0.8500           2       135      0.0320      True
+        BIRCH  2    1.0500           2       119      0.0405      True
+        BIRCH  2    1.2500           2       172      0.0327      True
+       KMeans  3 k-means++           3       103      0.0577      True
+Agglomerative  3      ward           3        57      0.0344      True
+Agglomerative  3   average           3         1      0.0496     False
+Agglomerative  3  complete           3        69      0.0148      True
+        BIRCH  3    0.6500           3        43      0.0360      True
+        BIRCH  3    0.8500           3       135      0.0329      True
+        BIRCH  3    1.0500           3        68      0.0343      True
+        BIRCH  3    1.2500           3        47      0.0348      True
+       KMeans  4 k-means++           4        83      0.0530      True
+Agglomerative  4      ward           4        57      0.0288      True
+Agglomerative  4   average           4         1      0.0305     False
+Agglomerative  4  complete           4        69      0.0101      True
+        BIRCH  4    0.6500           4        43      0.0353      True
+        BIRCH  4    0.8500           4        29      0.0361      True
+        BIRCH  4    1.0500           4        59      0.0323      True
+        BIRCH  4    1.2500           4        47      0.0315      True
+       KMeans  5 k-means++           5        81      0.0484      True
+Agglomerative  5      ward           5        57      0.0322      True
+Agglomerative  5   average           5         1      0.0283     False
+Agglomerative  5  complete           5        45      0.0059      True
+        BIRCH  5    0.6500           5        43      0.0287      True
+        BIRCH  5    0.8500           5        29      0.0369      True
+        BIRCH  5    1.0500           5        50      0.0267      True
+        BIRCH  5    1.2500           5        47      0.0269      True
+       KMeans  6 k-means++           6        40      0.0508      True
+Agglomerative  6      ward           6        52      0.0307      True
+Agglomerative  6   average           6         1      0.0152     False
+Agglomerative  6  complete           6        24      0.0055     False
+        BIRCH  6    0.6500           6        43      0.0253      True
+        BIRCH  6    0.8500           6        29      0.0370      True
+        BIRCH  6    1.0500           6        50      0.0290      True
+        BIRCH  6    1.2500           6        47      0.0292      True
+       KMeans  7 k-means++           7        39      0.0462      True
+Agglomerative  7      ward           7        33      0.0222      True
+Agglomerative  7   average           7         1      0.0098     False
+Agglomerative  7  complete           7        24      0.0083     False
+        BIRCH  7    0.6500           7        43      0.0262      True
+        BIRCH  7    0.8500           7        29      0.0317      True
+        BIRCH  7    1.0500           7        50      0.0263      True
+        BIRCH  7    1.2500           7        47      0.0288      True
+       KMeans  8 k-means++           8        34      0.0510      True
+Agglomerative  8      ward           8        24      0.0187     False
+Agglomerative  8   average           8         1      0.0127     False
+Agglomerative  8  complete           8        18      0.0092     False
+        BIRCH  8    0.6500           8        23      0.0168     False
+        BIRCH  8    0.8500           8        29      0.0284      True
+        BIRCH  8    1.0500           8        50      0.0275      True
+        BIRCH  8    1.2500           8        28      0.0263      True
+
+Лучшие допустимые конфигурации
+       method  k   setting  n_clusters  min_size  silhouette  eligible  stability_ari  valid_repeats  recommendation_ari  recommendation_nmi
+       KMeans  3 k-means++           3       103      0.0577      True         0.9331             15              0.0214              0.0152
+        BIRCH  2    1.0500           2       119      0.0405      True         0.0645             15              0.0439              0.0237
+Agglomerative  3      ward           3        57      0.0344      True         0.3840             15              0.0202              0.0172
+Доля объяснённой дисперсии PCA: 7.25% и 6.85%.
+
+Профили кластеров
+         count  unique_ids   style    price  rating  season  recommendation  last_sales
+Cluster
+1          235         224  casual  average   4.500  winter           0.362     215.500
+2          162         154  casual      low   4.600  summer           0.407     339.500
+3          103         100   party  average   4.700  spring           0.573     106.500

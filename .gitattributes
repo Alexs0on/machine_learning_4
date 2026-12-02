@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.png binary
+*.npz binary
+*.keras binary
+*.docx binary
+*.gz binary
+/3/data/3D_spatial_network.txt binary
+/4/data/Sensorless_drive_diagnosis.txt binary

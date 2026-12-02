@@ -1,0 +1,27 @@
+# Локальные окружения и кэши Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# Настройки и временные файлы
+.env
+.env.*
+!.env.example
+Thumbs.db
+Desktop.ini
+.DS_Store
+~$*.docx
+/.vscode/*.log
+
+# Дубли скачанных архивов и локальные настройки Keras
+/3/data/road.zip
+/4/data/drive.zip
+/6/data/keras.json
+
+# Промежуточные файлы TensorFlow
+/6/fashion_cnn_training.keras
+/6/training_log.txt

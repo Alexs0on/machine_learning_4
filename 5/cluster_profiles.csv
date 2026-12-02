@@ -1,0 +1,4 @@
+Cluster,count,unique_ids,style,price,rating,season,recommendation,last_sales
+1,235,224,casual,average,4.500000,winter,0.361702,215.500000
+2,162,154,casual,low,4.600000,summer,0.407407,339.500000
+3,103,100,party,average,4.700000,spring,0.572816,106.500000
